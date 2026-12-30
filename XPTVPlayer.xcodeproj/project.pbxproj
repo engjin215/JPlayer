@@ -1,0 +1,860 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		05DDAADA30FDC99F0029FD89 /* FeaturedHomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BFDC80B361701BB488B22064 /* FeaturedHomeView.swift */; };
+		07ED9B8ABD690735261FF7BB /* SiteConfig.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2CFCA21A549CDEC00B1052B6 /* SiteConfig.swift */; };
+		0B619E463721D2BC516FE6D5 /* SiteStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 45AA63C986D0803A6F8A801B /* SiteStore.swift */; };
+		0B88A72256582BDF65C98DD9 /* RankingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 11526D0332D1ABB23954CD0B /* RankingsView.swift */; };
+		0ED78CC25ECE93E5BF8CE4A7 /* SiteConfig.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2CFCA21A549CDEC00B1052B6 /* SiteConfig.swift */; };
+		0EEA68F185C56B1333546E32 /* default_sites.json in Resources */ = {isa = PBXBuildFile; fileRef = EC0A5E3BF487D010F4447EB6 /* default_sites.json */; };
+		0FC3FC4DDA8D39B3471EDBC5 /* XPTVJSRuntime.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7F47794037D877F5AD2226D5 /* XPTVJSRuntime.swift */; };
+		12D1065115A01892C7A09796 /* LibraryViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = D4856D3FBF1F4304F596E0D4 /* LibraryViews.swift */; };
+		143B7514F873A7E0A8748458 /* SiteImportView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 49FA89203B8DC186B349320D /* SiteImportView.swift */; };
+		1471B330B5D54115EB8749C2 /* VideoPlayerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F222CA861D105C8CF6EAE015 /* VideoPlayerView.swift */; };
+		227A2E07891043A5FC563277 /* XPTVJSRuntime.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7F47794037D877F5AD2226D5 /* XPTVJSRuntime.swift */; };
+		230FDD6A130B21054B595CA5 /* kanju82.js in Resources */ = {isa = PBXBuildFile; fileRef = DD1361247133706329CA6EF3 /* kanju82.js */; };
+		29DDC5CA4C2F099E2F91E68C /* AIMovieRecommenderService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A62435D42806BB6FE8BE9295 /* AIMovieRecommenderService.swift */; };
+		2B2178E7401926F11CB29AB8 /* GlobalSearchView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE7CA356D9DC5A08D07E6F90 /* GlobalSearchView.swift */; };
+		2DD8F88660BBD2C27742A73D /* LibraryStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A594B08911597C01FBEE098 /* LibraryStore.swift */; };
+		323AFC2B478CC695F19BC9DA /* VodPosterCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BBB464A8733C9D45353939FB /* VodPosterCardView.swift */; };
+		3329F1964B81DAF6D502844F /* VodPosterCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BBB464A8733C9D45353939FB /* VodPosterCardView.swift */; };
+		3A46BA206FFF81286DF04B6C /* DiscoverFilterView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6D40042E26D4AFAB9E8E8992 /* DiscoverFilterView.swift */; };
+		3CE9F7AACD327C7510B85887 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0B123DDA6DAEFE67D63018FE /* ContentView.swift */; };
+		3D5239B3EF416A1658FB573B /* xptv_vendor.js in Resources */ = {isa = PBXBuildFile; fileRef = 05FCB00B0CCA0769E27F8651 /* xptv_vendor.js */; };
+		3F0384DDD8B1D31DE714C8B0 /* VodDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 493613B10EC69A862FB5C8F1 /* VodDetailView.swift */; };
+		48F032EDF25CA05BEFE5E106 /* default_sites.json in Resources */ = {isa = PBXBuildFile; fileRef = EC0A5E3BF487D010F4447EB6 /* default_sites.json */; };
+		54B1E8D3A68F3DAC84C2C315 /* XPTVRuntimeTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8DD6DBF874B8BAD7F4C355C8 /* XPTVRuntimeTests.swift */; };
+		57E6675452FC90CAE1857B70 /* LANRemoteSearchServer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0E369EBD4D90593F844787DF /* LANRemoteSearchServer.swift */; };
+		5B6C726A1023F07583675691 /* LANRemoteSearchServer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0E369EBD4D90593F844787DF /* LANRemoteSearchServer.swift */; };
+		6032991739AD56E7BA1290D3 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 686C2C5A3D09B3B1276F28C3 /* Assets.xcassets */; };
+		6596CD79B2998AF2E75CA84B /* MacCMSClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7B134D9A8CE0E7CF0A14AF00 /* MacCMSClient.swift */; };
+		6715236164BE9A1EB1A2BE6F /* FeaturedHomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BFDC80B361701BB488B22064 /* FeaturedHomeView.swift */; };
+		6E431D7A8B2952A0CA92DECE /* GistSyncService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 23D276A627ABFE6EDA78E8E7 /* GistSyncService.swift */; };
+		6F38FE252CF3CCBD07327F5F /* LocalMediaView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 13CAF571CD2C1E1C10904D7B /* LocalMediaView.swift */; };
+		7447629D61F1DFC1A7B5CB47 /* DoubanMetadataService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0927EF67610176B489EE8E5F /* DoubanMetadataService.swift */; };
+		745F291E567FA57B321B7F4F /* VodPosterCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BBB464A8733C9D45353939FB /* VodPosterCardView.swift */; };
+		77DED2E8984FAC4046328AA7 /* AIMovieRecommenderService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A62435D42806BB6FE8BE9295 /* AIMovieRecommenderService.swift */; };
+		786A0E21D8E313C1FBB572B4 /* MacCMSClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7B134D9A8CE0E7CF0A14AF00 /* MacCMSClient.swift */; };
+		78D1CC0FB9A45B65E84CBF21 /* XPTVJSRuntime.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7F47794037D877F5AD2226D5 /* XPTVJSRuntime.swift */; };
+		7BBE8531B0CC22D7051990A9 /* VodService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6D13671AF8955DAB79FD2BE4 /* VodService.swift */; };
+		7D789C47C44369E12956B618 /* DiscoverFilterView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6D40042E26D4AFAB9E8E8992 /* DiscoverFilterView.swift */; };
+		7D8E77776223A41E18ABB18C /* VideoPlayerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F222CA861D105C8CF6EAE015 /* VideoPlayerView.swift */; };
+		86A74B43A9E39B6DB376A8E3 /* XPTVPlayerApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = EACCC75FE68C2F2C5F33DF22 /* XPTVPlayerApp.swift */; };
+		8D0A2E08118BEE1BCA487B50 /* XPTVPlayerApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = EACCC75FE68C2F2C5F33DF22 /* XPTVPlayerApp.swift */; };
+		8D5B0BED848C1745A28164BE /* GistSyncService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 23D276A627ABFE6EDA78E8E7 /* GistSyncService.swift */; };
+		8E2781F98AB78789BC51D7B7 /* DoubanMetadataService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0927EF67610176B489EE8E5F /* DoubanMetadataService.swift */; };
+		8F225805F5D0ED0CE08D9B24 /* RankingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 11526D0332D1ABB23954CD0B /* RankingsView.swift */; };
+		955EDD59245F1BF281CC6AA7 /* SiteImportView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 49FA89203B8DC186B349320D /* SiteImportView.swift */; };
+		A2EEFC1A6D11CA1322D0D8D0 /* GlobalSearchView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE7CA356D9DC5A08D07E6F90 /* GlobalSearchView.swift */; };
+		A55B2A25B683EC10F49391E0 /* DiscoverFilterView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6D40042E26D4AFAB9E8E8992 /* DiscoverFilterView.swift */; };
+		A574FA846273B0DF71EBFDB1 /* LibraryStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A594B08911597C01FBEE098 /* LibraryStore.swift */; };
+		A9063816ED78BA520F89BE04 /* GlobalSearchView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE7CA356D9DC5A08D07E6F90 /* GlobalSearchView.swift */; };
+		AD46D7EF7C94D87DBC5B2463 /* SiteImportView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 49FA89203B8DC186B349320D /* SiteImportView.swift */; };
+		B1F468B011AB47A43487EF5A /* LocalMediaView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 13CAF571CD2C1E1C10904D7B /* LocalMediaView.swift */; };
+		B39BBF802FFDB5632A48C598 /* LibraryStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A594B08911597C01FBEE098 /* LibraryStore.swift */; };
+		B55AA31CEDA65F1EE7B097E6 /* VodService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6D13671AF8955DAB79FD2BE4 /* VodService.swift */; };
+		B57F17C8E5071131EB284883 /* kanju82.js in Resources */ = {isa = PBXBuildFile; fileRef = DD1361247133706329CA6EF3 /* kanju82.js */; };
+		B8A56D38831BDF389912AFC8 /* xptv_vendor.js in Resources */ = {isa = PBXBuildFile; fileRef = 05FCB00B0CCA0769E27F8651 /* xptv_vendor.js */; };
+		B946F88546F035890B533782 /* SiteStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 45AA63C986D0803A6F8A801B /* SiteStore.swift */; };
+		B9543003DCC6DACC62806B68 /* VodDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 493613B10EC69A862FB5C8F1 /* VodDetailView.swift */; };
+		BC81D1BC25E628B0E44FC55C /* MacCMSClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7B134D9A8CE0E7CF0A14AF00 /* MacCMSClient.swift */; };
+		CA96409BEAA5795F7816E414 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 686C2C5A3D09B3B1276F28C3 /* Assets.xcassets */; };
+		CA96AB7CF5F3D683F55926C0 /* SiteStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 45AA63C986D0803A6F8A801B /* SiteStore.swift */; };
+		CBCA9A35B1A25E0DD71F12F4 /* LibraryViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = D4856D3FBF1F4304F596E0D4 /* LibraryViews.swift */; };
+		D4C8FE91FBCFFD242F4B3FF0 /* VodService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6D13671AF8955DAB79FD2BE4 /* VodService.swift */; };
+		D4E2A8C5CCA603FE7CBADC99 /* VideoPlayerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F222CA861D105C8CF6EAE015 /* VideoPlayerView.swift */; };
+		D7673FCAB6C302FE1281F419 /* SiteConfig.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2CFCA21A549CDEC00B1052B6 /* SiteConfig.swift */; };
+		D7CFFF07F2F7B97804C08F8D /* VodDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 493613B10EC69A862FB5C8F1 /* VodDetailView.swift */; };
+		D808D671B102BB69F2D141B7 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0B123DDA6DAEFE67D63018FE /* ContentView.swift */; };
+		D926884FE500DC155859CA31 /* AIMovieRecommenderService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A62435D42806BB6FE8BE9295 /* AIMovieRecommenderService.swift */; };
+		E28684287F7D547BE4191FB9 /* RankingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 11526D0332D1ABB23954CD0B /* RankingsView.swift */; };
+		E31634D0594B4CB3BCBE1C1C /* kanju82.js in Resources */ = {isa = PBXBuildFile; fileRef = DD1361247133706329CA6EF3 /* kanju82.js */; };
+		E79C3401FC22D5AC61994DEE /* DoubanMetadataService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0927EF67610176B489EE8E5F /* DoubanMetadataService.swift */; };
+		ECFBFE5B828443CCA0156AD0 /* LocalMediaView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 13CAF571CD2C1E1C10904D7B /* LocalMediaView.swift */; };
+		EE0ED248647CDB200011DEE7 /* GistSyncService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 23D276A627ABFE6EDA78E8E7 /* GistSyncService.swift */; };
+		F26D6BC5BCDBD1C71DA12F7D /* xptv_vendor.js in Resources */ = {isa = PBXBuildFile; fileRef = 05FCB00B0CCA0769E27F8651 /* xptv_vendor.js */; };
+		F3697A9F94DF0D48A9951C27 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0B123DDA6DAEFE67D63018FE /* ContentView.swift */; };
+		F51FE341E6C5AF53BF1DD632 /* default_sites.json in Resources */ = {isa = PBXBuildFile; fileRef = EC0A5E3BF487D010F4447EB6 /* default_sites.json */; };
+		F6FC9BEAC334938DCB318517 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 686C2C5A3D09B3B1276F28C3 /* Assets.xcassets */; };
+		F8DA1C91341160963F3EB0B1 /* FeaturedHomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BFDC80B361701BB488B22064 /* FeaturedHomeView.swift */; };
+		FD35893C7F4F261D0F26D66D /* XPTVPlayerApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = EACCC75FE68C2F2C5F33DF22 /* XPTVPlayerApp.swift */; };
+		FDC4A858038EB298E9F8380B /* LANRemoteSearchServer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0E369EBD4D90593F844787DF /* LANRemoteSearchServer.swift */; };
+		FF85D5773374414B6B936B82 /* LibraryViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = D4856D3FBF1F4304F596E0D4 /* LibraryViews.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		5BDBA2B36CA25E65C7939996 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = DD0E33FFA91AEB366F6A1238 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 6FE9803E642D671F82BE82D1;
+			remoteInfo = XPTVPlayer_macOS;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		05FCB00B0CCA0769E27F8651 /* xptv_vendor.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = xptv_vendor.js; sourceTree = "<group>"; };
+		0927EF67610176B489EE8E5F /* DoubanMetadataService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DoubanMetadataService.swift; sourceTree = "<group>"; };
+		0B123DDA6DAEFE67D63018FE /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		0E369EBD4D90593F844787DF /* LANRemoteSearchServer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LANRemoteSearchServer.swift; sourceTree = "<group>"; };
+		11526D0332D1ABB23954CD0B /* RankingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RankingsView.swift; sourceTree = "<group>"; };
+		13CAF571CD2C1E1C10904D7B /* LocalMediaView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocalMediaView.swift; sourceTree = "<group>"; };
+		23D276A627ABFE6EDA78E8E7 /* GistSyncService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GistSyncService.swift; sourceTree = "<group>"; };
+		27C5C3FAD0617A8A76E31643 /* XPTVPlayer.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = XPTVPlayer.entitlements; sourceTree = "<group>"; };
+		2CFCA21A549CDEC00B1052B6 /* SiteConfig.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SiteConfig.swift; sourceTree = "<group>"; };
+		447FED13F859C960E4143FA4 /* XPTVPlayerTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = XPTVPlayerTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		45AA63C986D0803A6F8A801B /* SiteStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SiteStore.swift; sourceTree = "<group>"; };
+		493613B10EC69A862FB5C8F1 /* VodDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VodDetailView.swift; sourceTree = "<group>"; };
+		49FA89203B8DC186B349320D /* SiteImportView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SiteImportView.swift; sourceTree = "<group>"; };
+		686C2C5A3D09B3B1276F28C3 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		6B686E980C3E5DB5F26DFA53 /* XPTVPlayer.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = XPTVPlayer.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		6D13671AF8955DAB79FD2BE4 /* VodService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VodService.swift; sourceTree = "<group>"; };
+		6D40042E26D4AFAB9E8E8992 /* DiscoverFilterView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DiscoverFilterView.swift; sourceTree = "<group>"; };
+		7B134D9A8CE0E7CF0A14AF00 /* MacCMSClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MacCMSClient.swift; sourceTree = "<group>"; };
+		7F47794037D877F5AD2226D5 /* XPTVJSRuntime.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = XPTVJSRuntime.swift; sourceTree = "<group>"; };
+		8A594B08911597C01FBEE098 /* LibraryStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LibraryStore.swift; sourceTree = "<group>"; };
+		8DD6DBF874B8BAD7F4C355C8 /* XPTVRuntimeTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = XPTVRuntimeTests.swift; sourceTree = "<group>"; };
+		A62435D42806BB6FE8BE9295 /* AIMovieRecommenderService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AIMovieRecommenderService.swift; sourceTree = "<group>"; };
+		BBB464A8733C9D45353939FB /* VodPosterCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VodPosterCardView.swift; sourceTree = "<group>"; };
+		BFDC80B361701BB488B22064 /* FeaturedHomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FeaturedHomeView.swift; sourceTree = "<group>"; };
+		D4856D3FBF1F4304F596E0D4 /* LibraryViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LibraryViews.swift; sourceTree = "<group>"; };
+		DD1361247133706329CA6EF3 /* kanju82.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = kanju82.js; sourceTree = "<group>"; };
+		EACCC75FE68C2F2C5F33DF22 /* XPTVPlayerApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = XPTVPlayerApp.swift; sourceTree = "<group>"; };
+		EC0A5E3BF487D010F4447EB6 /* default_sites.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = default_sites.json; sourceTree = "<group>"; };
+		F222CA861D105C8CF6EAE015 /* VideoPlayerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VideoPlayerView.swift; sourceTree = "<group>"; };
+		F259C98F81D049BBF3579EF6 /* XPTVPlayer.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = XPTVPlayer.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		F86ABE05E061D090CA46AF23 /* XPTVPlayer.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = XPTVPlayer.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		FE7CA356D9DC5A08D07E6F90 /* GlobalSearchView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GlobalSearchView.swift; sourceTree = "<group>"; };
+		FF1B1761C1CE85FA0C0C57F2 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		043395E923A8D08F2D021AA0 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				2CFCA21A549CDEC00B1052B6 /* SiteConfig.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		257812F7855DA07073EF39C2 /* Runtime */ = {
+			isa = PBXGroup;
+			children = (
+				7F47794037D877F5AD2226D5 /* XPTVJSRuntime.swift */,
+			);
+			path = Runtime;
+			sourceTree = "<group>";
+		};
+		44EF91BAA781A4C4A58D7AE0 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				A62435D42806BB6FE8BE9295 /* AIMovieRecommenderService.swift */,
+				0927EF67610176B489EE8E5F /* DoubanMetadataService.swift */,
+				23D276A627ABFE6EDA78E8E7 /* GistSyncService.swift */,
+				0E369EBD4D90593F844787DF /* LANRemoteSearchServer.swift */,
+				8A594B08911597C01FBEE098 /* LibraryStore.swift */,
+				7B134D9A8CE0E7CF0A14AF00 /* MacCMSClient.swift */,
+				45AA63C986D0803A6F8A801B /* SiteStore.swift */,
+				6D13671AF8955DAB79FD2BE4 /* VodService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		4D3BB9EDAF1117FEEADDC76A /* App */ = {
+			isa = PBXGroup;
+			children = (
+				EACCC75FE68C2F2C5F33DF22 /* XPTVPlayerApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		65FEBF49F000B1A727CBF3D1 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				686C2C5A3D09B3B1276F28C3 /* Assets.xcassets */,
+				EC0A5E3BF487D010F4447EB6 /* default_sites.json */,
+				DD1361247133706329CA6EF3 /* kanju82.js */,
+				05FCB00B0CCA0769E27F8651 /* xptv_vendor.js */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		92D3C788D1A7CA01222F5011 = {
+			isa = PBXGroup;
+			children = (
+				65FEBF49F000B1A727CBF3D1 /* Resources */,
+				C4F48B956685695F69BB937B /* Sources */,
+				A356A31744FF5BD82759554C /* Tests */,
+				E68694DB000AA0E88EF1B693 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		A356A31744FF5BD82759554C /* Tests */ = {
+			isa = PBXGroup;
+			children = (
+				8DD6DBF874B8BAD7F4C355C8 /* XPTVRuntimeTests.swift */,
+			);
+			path = Tests;
+			sourceTree = "<group>";
+		};
+		C4F48B956685695F69BB937B /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				FF1B1761C1CE85FA0C0C57F2 /* Info.plist */,
+				27C5C3FAD0617A8A76E31643 /* XPTVPlayer.entitlements */,
+				4D3BB9EDAF1117FEEADDC76A /* App */,
+				043395E923A8D08F2D021AA0 /* Models */,
+				257812F7855DA07073EF39C2 /* Runtime */,
+				44EF91BAA781A4C4A58D7AE0 /* Services */,
+				F1477B465FFFA81A65E76EFA /* Views */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		E68694DB000AA0E88EF1B693 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				6B686E980C3E5DB5F26DFA53 /* XPTVPlayer.app */,
+				F86ABE05E061D090CA46AF23 /* XPTVPlayer.app */,
+				F259C98F81D049BBF3579EF6 /* XPTVPlayer.app */,
+				447FED13F859C960E4143FA4 /* XPTVPlayerTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		F1477B465FFFA81A65E76EFA /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				0B123DDA6DAEFE67D63018FE /* ContentView.swift */,
+				6D40042E26D4AFAB9E8E8992 /* DiscoverFilterView.swift */,
+				BFDC80B361701BB488B22064 /* FeaturedHomeView.swift */,
+				FE7CA356D9DC5A08D07E6F90 /* GlobalSearchView.swift */,
+				D4856D3FBF1F4304F596E0D4 /* LibraryViews.swift */,
+				13CAF571CD2C1E1C10904D7B /* LocalMediaView.swift */,
+				11526D0332D1ABB23954CD0B /* RankingsView.swift */,
+				49FA89203B8DC186B349320D /* SiteImportView.swift */,
+				F222CA861D105C8CF6EAE015 /* VideoPlayerView.swift */,
+				493613B10EC69A862FB5C8F1 /* VodDetailView.swift */,
+				BBB464A8733C9D45353939FB /* VodPosterCardView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		479CABD94A2A8384E75A760F /* XPTVPlayerTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AA4050D20E55D87A266C919A /* Build configuration list for PBXNativeTarget "XPTVPlayerTests" */;
+			buildPhases = (
+				E67155CE63CFBB2B9ED23D7A /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				1303F0529E8F57E9E27025AB /* PBXTargetDependency */,
+			);
+			name = XPTVPlayerTests;
+			packageProductDependencies = (
+			);
+			productName = XPTVPlayerTests;
+			productReference = 447FED13F859C960E4143FA4 /* XPTVPlayerTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		6FE9803E642D671F82BE82D1 /* XPTVPlayer_macOS */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = CB10114C7694AD82E69FD071 /* Build configuration list for PBXNativeTarget "XPTVPlayer_macOS" */;
+			buildPhases = (
+				B4340B1FCB0BD41174B2099F /* Sources */,
+				51324580BBEF921DEA64283E /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = XPTVPlayer_macOS;
+			packageProductDependencies = (
+			);
+			productName = XPTVPlayer_macOS;
+			productReference = F86ABE05E061D090CA46AF23 /* XPTVPlayer.app */;
+			productType = "com.apple.product-type.application";
+		};
+		E3000A97E0FF3DA0CFB49FFE /* XPTVPlayer_tvOS */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B6BCD1FC0C0B139B473EF9AC /* Build configuration list for PBXNativeTarget "XPTVPlayer_tvOS" */;
+			buildPhases = (
+				0187E74C0343CBC69066C9B7 /* Sources */,
+				B8366AF3326363D4DAC31D78 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = XPTVPlayer_tvOS;
+			packageProductDependencies = (
+			);
+			productName = XPTVPlayer_tvOS;
+			productReference = F259C98F81D049BBF3579EF6 /* XPTVPlayer.app */;
+			productType = "com.apple.product-type.application";
+		};
+		E45DB6AF1050DEF44F05A1E3 /* XPTVPlayer_iOS */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 37AE5BBBDA8C01D54460349C /* Build configuration list for PBXNativeTarget "XPTVPlayer_iOS" */;
+			buildPhases = (
+				D6ED1F57E10070D479EEF032 /* Sources */,
+				E7CFFF98E1943E7B4DD7CD7B /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = XPTVPlayer_iOS;
+			packageProductDependencies = (
+			);
+			productName = XPTVPlayer_iOS;
+			productReference = 6B686E980C3E5DB5F26DFA53 /* XPTVPlayer.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		DD0E33FFA91AEB366F6A1238 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					6FE9803E642D671F82BE82D1 = {
+						DevelopmentTeam = 5QJGG4GRR3;
+						ProvisioningStyle = Automatic;
+					};
+					E3000A97E0FF3DA0CFB49FFE = {
+						DevelopmentTeam = 5QJGG4GRR3;
+						ProvisioningStyle = Automatic;
+					};
+					E45DB6AF1050DEF44F05A1E3 = {
+						DevelopmentTeam = 5QJGG4GRR3;
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = F2742BC4FDB4619EFF526104 /* Build configuration list for PBXProject "XPTVPlayer" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 92D3C788D1A7CA01222F5011;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = E68694DB000AA0E88EF1B693 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				E45DB6AF1050DEF44F05A1E3 /* XPTVPlayer_iOS */,
+				6FE9803E642D671F82BE82D1 /* XPTVPlayer_macOS */,
+				E3000A97E0FF3DA0CFB49FFE /* XPTVPlayer_tvOS */,
+				479CABD94A2A8384E75A760F /* XPTVPlayerTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		51324580BBEF921DEA64283E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				CA96409BEAA5795F7816E414 /* Assets.xcassets in Resources */,
+				0EEA68F185C56B1333546E32 /* default_sites.json in Resources */,
+				E31634D0594B4CB3BCBE1C1C /* kanju82.js in Resources */,
+				3D5239B3EF416A1658FB573B /* xptv_vendor.js in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B8366AF3326363D4DAC31D78 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6032991739AD56E7BA1290D3 /* Assets.xcassets in Resources */,
+				48F032EDF25CA05BEFE5E106 /* default_sites.json in Resources */,
+				230FDD6A130B21054B595CA5 /* kanju82.js in Resources */,
+				B8A56D38831BDF389912AFC8 /* xptv_vendor.js in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E7CFFF98E1943E7B4DD7CD7B /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F6FC9BEAC334938DCB318517 /* Assets.xcassets in Resources */,
+				F51FE341E6C5AF53BF1DD632 /* default_sites.json in Resources */,
+				B57F17C8E5071131EB284883 /* kanju82.js in Resources */,
+				F26D6BC5BCDBD1C71DA12F7D /* xptv_vendor.js in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		0187E74C0343CBC69066C9B7 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D926884FE500DC155859CA31 /* AIMovieRecommenderService.swift in Sources */,
+				F3697A9F94DF0D48A9951C27 /* ContentView.swift in Sources */,
+				A55B2A25B683EC10F49391E0 /* DiscoverFilterView.swift in Sources */,
+				7447629D61F1DFC1A7B5CB47 /* DoubanMetadataService.swift in Sources */,
+				6715236164BE9A1EB1A2BE6F /* FeaturedHomeView.swift in Sources */,
+				6E431D7A8B2952A0CA92DECE /* GistSyncService.swift in Sources */,
+				A2EEFC1A6D11CA1322D0D8D0 /* GlobalSearchView.swift in Sources */,
+				5B6C726A1023F07583675691 /* LANRemoteSearchServer.swift in Sources */,
+				A574FA846273B0DF71EBFDB1 /* LibraryStore.swift in Sources */,
+				CBCA9A35B1A25E0DD71F12F4 /* LibraryViews.swift in Sources */,
+				B1F468B011AB47A43487EF5A /* LocalMediaView.swift in Sources */,
+				6596CD79B2998AF2E75CA84B /* MacCMSClient.swift in Sources */,
+				8F225805F5D0ED0CE08D9B24 /* RankingsView.swift in Sources */,
+				07ED9B8ABD690735261FF7BB /* SiteConfig.swift in Sources */,
+				AD46D7EF7C94D87DBC5B2463 /* SiteImportView.swift in Sources */,
+				CA96AB7CF5F3D683F55926C0 /* SiteStore.swift in Sources */,
+				D4E2A8C5CCA603FE7CBADC99 /* VideoPlayerView.swift in Sources */,
+				B9543003DCC6DACC62806B68 /* VodDetailView.swift in Sources */,
+				3329F1964B81DAF6D502844F /* VodPosterCardView.swift in Sources */,
+				7BBE8531B0CC22D7051990A9 /* VodService.swift in Sources */,
+				0FC3FC4DDA8D39B3471EDBC5 /* XPTVJSRuntime.swift in Sources */,
+				8D0A2E08118BEE1BCA487B50 /* XPTVPlayerApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B4340B1FCB0BD41174B2099F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				29DDC5CA4C2F099E2F91E68C /* AIMovieRecommenderService.swift in Sources */,
+				D808D671B102BB69F2D141B7 /* ContentView.swift in Sources */,
+				7D789C47C44369E12956B618 /* DiscoverFilterView.swift in Sources */,
+				E79C3401FC22D5AC61994DEE /* DoubanMetadataService.swift in Sources */,
+				F8DA1C91341160963F3EB0B1 /* FeaturedHomeView.swift in Sources */,
+				EE0ED248647CDB200011DEE7 /* GistSyncService.swift in Sources */,
+				A9063816ED78BA520F89BE04 /* GlobalSearchView.swift in Sources */,
+				57E6675452FC90CAE1857B70 /* LANRemoteSearchServer.swift in Sources */,
+				B39BBF802FFDB5632A48C598 /* LibraryStore.swift in Sources */,
+				12D1065115A01892C7A09796 /* LibraryViews.swift in Sources */,
+				6F38FE252CF3CCBD07327F5F /* LocalMediaView.swift in Sources */,
+				786A0E21D8E313C1FBB572B4 /* MacCMSClient.swift in Sources */,
+				E28684287F7D547BE4191FB9 /* RankingsView.swift in Sources */,
+				0ED78CC25ECE93E5BF8CE4A7 /* SiteConfig.swift in Sources */,
+				143B7514F873A7E0A8748458 /* SiteImportView.swift in Sources */,
+				B946F88546F035890B533782 /* SiteStore.swift in Sources */,
+				7D8E77776223A41E18ABB18C /* VideoPlayerView.swift in Sources */,
+				3F0384DDD8B1D31DE714C8B0 /* VodDetailView.swift in Sources */,
+				323AFC2B478CC695F19BC9DA /* VodPosterCardView.swift in Sources */,
+				D4C8FE91FBCFFD242F4B3FF0 /* VodService.swift in Sources */,
+				227A2E07891043A5FC563277 /* XPTVJSRuntime.swift in Sources */,
+				FD35893C7F4F261D0F26D66D /* XPTVPlayerApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D6ED1F57E10070D479EEF032 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				77DED2E8984FAC4046328AA7 /* AIMovieRecommenderService.swift in Sources */,
+				3CE9F7AACD327C7510B85887 /* ContentView.swift in Sources */,
+				3A46BA206FFF81286DF04B6C /* DiscoverFilterView.swift in Sources */,
+				8E2781F98AB78789BC51D7B7 /* DoubanMetadataService.swift in Sources */,
+				05DDAADA30FDC99F0029FD89 /* FeaturedHomeView.swift in Sources */,
+				8D5B0BED848C1745A28164BE /* GistSyncService.swift in Sources */,
+				2B2178E7401926F11CB29AB8 /* GlobalSearchView.swift in Sources */,
+				FDC4A858038EB298E9F8380B /* LANRemoteSearchServer.swift in Sources */,
+				2DD8F88660BBD2C27742A73D /* LibraryStore.swift in Sources */,
+				FF85D5773374414B6B936B82 /* LibraryViews.swift in Sources */,
+				ECFBFE5B828443CCA0156AD0 /* LocalMediaView.swift in Sources */,
+				BC81D1BC25E628B0E44FC55C /* MacCMSClient.swift in Sources */,
+				0B88A72256582BDF65C98DD9 /* RankingsView.swift in Sources */,
+				D7673FCAB6C302FE1281F419 /* SiteConfig.swift in Sources */,
+				955EDD59245F1BF281CC6AA7 /* SiteImportView.swift in Sources */,
+				0B619E463721D2BC516FE6D5 /* SiteStore.swift in Sources */,
+				1471B330B5D54115EB8749C2 /* VideoPlayerView.swift in Sources */,
+				D7CFFF07F2F7B97804C08F8D /* VodDetailView.swift in Sources */,
+				745F291E567FA57B321B7F4F /* VodPosterCardView.swift in Sources */,
+				B55AA31CEDA65F1EE7B097E6 /* VodService.swift in Sources */,
+				78D1CC0FB9A45B65E84CBF21 /* XPTVJSRuntime.swift in Sources */,
+				86A74B43A9E39B6DB376A8E3 /* XPTVPlayerApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E67155CE63CFBB2B9ED23D7A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				54B1E8D3A68F3DAC84C2C315 /* XPTVRuntimeTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		1303F0529E8F57E9E27025AB /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 6FE9803E642D671F82BE82D1 /* XPTVPlayer_macOS */;
+			targetProxy = 5BDBA2B36CA25E65C7939996 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		457B0558700273B5FC79ED28 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 6.0;
+				TVOS_DEPLOYMENT_TARGET = 17.0;
+			};
+			name = Debug;
+		};
+		4E6629E91D55715A5F868D7D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				"ASSETCATALOG_COMPILER_APPICON_NAME[sdk=appletv*]" = AppIconTV;
+				CODE_SIGN_ENTITLEMENTS = Sources/XPTVPlayer.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				DEVELOPMENT_TEAM = 5QJGG4GRR3;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_OUTGOING_NETWORK_CONNECTIONS = YES;
+				INFOPLIST_FILE = Sources/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = JPlayer;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "com.xptvplayer.XPTVPlayer-macOS";
+				PRODUCT_NAME = XPTVPlayer;
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		529E18115D0E2A06D2FB52F1 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				COMBINE_HIDPI_IMAGES = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.xptvplayer.XPTVPlayerTests;
+				SDKROOT = macosx;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/XPTVPlayer.app/Contents/MacOS/XPTVPlayer";
+			};
+			name = Release;
+		};
+		6237533A26669CB8808B13EC /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				"ASSETCATALOG_COMPILER_APPICON_NAME[sdk=appletv*]" = AppIconTV;
+				ASSETCATALOG_COMPILER_LAUNCHIMAGE_NAME = LaunchImage;
+				CODE_SIGN_ENTITLEMENTS = Sources/XPTVPlayer.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = 5QJGG4GRR3;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_OUTGOING_NETWORK_CONNECTIONS = YES;
+				INFOPLIST_FILE = Sources/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = JPlayer;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "com.xptvplayer.XPTVPlayer-tvOS";
+				PRODUCT_NAME = XPTVPlayer;
+				SDKROOT = appletvos;
+				TARGETED_DEVICE_FAMILY = 3;
+			};
+			name = Release;
+		};
+		83A0E6D2EA21AE1DE08152BF /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				"ASSETCATALOG_COMPILER_APPICON_NAME[sdk=appletv*]" = AppIconTV;
+				ASSETCATALOG_COMPILER_LAUNCHIMAGE_NAME = LaunchImage;
+				CODE_SIGN_ENTITLEMENTS = Sources/XPTVPlayer.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = 5QJGG4GRR3;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_OUTGOING_NETWORK_CONNECTIONS = YES;
+				INFOPLIST_FILE = Sources/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = JPlayer;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "com.xptvplayer.XPTVPlayer-tvOS";
+				PRODUCT_NAME = XPTVPlayer;
+				SDKROOT = appletvos;
+				TARGETED_DEVICE_FAMILY = 3;
+			};
+			name = Debug;
+		};
+		94D11ED6232E973A7DE08F57 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				"ASSETCATALOG_COMPILER_APPICON_NAME[sdk=appletv*]" = AppIconTV;
+				CODE_SIGN_ENTITLEMENTS = Sources/XPTVPlayer.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				DEVELOPMENT_TEAM = 5QJGG4GRR3;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_OUTGOING_NETWORK_CONNECTIONS = YES;
+				INFOPLIST_FILE = Sources/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = JPlayer;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "com.xptvplayer.XPTVPlayer-macOS";
+				PRODUCT_NAME = XPTVPlayer;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		A6E65E2CFA2AF3F5760E1B89 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				"ASSETCATALOG_COMPILER_APPICON_NAME[sdk=appletv*]" = AppIconTV;
+				CODE_SIGN_ENTITLEMENTS = Sources/XPTVPlayer.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = 5QJGG4GRR3;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_OUTGOING_NETWORK_CONNECTIONS = YES;
+				INFOPLIST_FILE = Sources/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = JPlayer;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "com.xptvplayer.XPTVPlayer-iOS";
+				PRODUCT_NAME = XPTVPlayer;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		C9B6733E6A732DD37CB6A3D1 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 6.0;
+				TVOS_DEPLOYMENT_TARGET = 17.0;
+			};
+			name = Release;
+		};
+		DD43500FAAB0E6F216428A5B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				COMBINE_HIDPI_IMAGES = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.xptvplayer.XPTVPlayerTests;
+				SDKROOT = macosx;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/XPTVPlayer.app/Contents/MacOS/XPTVPlayer";
+			};
+			name = Debug;
+		};
+		EEB314A135D828F9B54627B3 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				"ASSETCATALOG_COMPILER_APPICON_NAME[sdk=appletv*]" = AppIconTV;
+				CODE_SIGN_ENTITLEMENTS = Sources/XPTVPlayer.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = 5QJGG4GRR3;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_OUTGOING_NETWORK_CONNECTIONS = YES;
+				INFOPLIST_FILE = Sources/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = JPlayer;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "com.xptvplayer.XPTVPlayer-iOS";
+				PRODUCT_NAME = XPTVPlayer;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		37AE5BBBDA8C01D54460349C /* Build configuration list for PBXNativeTarget "XPTVPlayer_iOS" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A6E65E2CFA2AF3F5760E1B89 /* Debug */,
+				EEB314A135D828F9B54627B3 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		AA4050D20E55D87A266C919A /* Build configuration list for PBXNativeTarget "XPTVPlayerTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DD43500FAAB0E6F216428A5B /* Debug */,
+				529E18115D0E2A06D2FB52F1 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		B6BCD1FC0C0B139B473EF9AC /* Build configuration list for PBXNativeTarget "XPTVPlayer_tvOS" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				83A0E6D2EA21AE1DE08152BF /* Debug */,
+				6237533A26669CB8808B13EC /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		CB10114C7694AD82E69FD071 /* Build configuration list for PBXNativeTarget "XPTVPlayer_macOS" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4E6629E91D55715A5F868D7D /* Debug */,
+				94D11ED6232E973A7DE08F57 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		F2742BC4FDB4619EFF526104 /* Build configuration list for PBXProject "XPTVPlayer" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				457B0558700273B5FC79ED28 /* Debug */,
+				C9B6733E6A732DD37CB6A3D1 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = DD0E33FFA91AEB366F6A1238 /* Project object */;
+}
